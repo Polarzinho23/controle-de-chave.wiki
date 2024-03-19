@@ -1,4 +1,4 @@
-# 1.Introducao
+# 1. Introducao
 
 ## 1.1 Propósito
 texto de visão
@@ -18,4 +18,4 @@ texto texto texto
 |----------------|---------|
 |**Que afeta**|AFETA...|
 |**cujo impacto é**|IMPACTO...|
-|**E uma boa solução seria**|SOLUÇÃO...
+|**E uma boa solução seria**|SOLUÇÃO...|
