@@ -14,8 +14,8 @@ texto texto texto
 texto texto texto 
 
 ## 2.2 Instrução do Problema
-|O problema Seria|PROBLENA...|
+|O problema Seria|dificuldade de entrega das chaves|
 |----------------|---------|
-|**Que afeta**|AFETA...|
-|**cujo impacto é**|IMPACTO...|
-|**E uma boa solução seria**|SOLUÇÃO...|
+|**Que afeta**|Professores e alunos |
+|**cujo impacto é**|Na limpeza dos laboiratorios e aulas|
+|**E uma boa solução seria**|uma aplicação web para o cadastors das entragas e poses das chaves |
