@@ -19,10 +19,10 @@ Este projeto propõe o desenvolvimento de um sistema de controle de chaves para 
 |**E uma boa solução seria**|uma aplicação web para o cadastors das entragas e poses das chaves |
 
 ## 2.3 Instrução de posição do produto
-|Para| o corpo docente e responsáveis|
+|Para| os servidores e alunos|
 |------|-------------------------------------|
-|que|                           |
-|0(a)|
-|que|                            |
-|diferente do|                        |
-|nosso produto|                            |
+|que| precisam de acesso ao sistema de controle de chaves da instituição, seja por meio de uma plataforma online ou de um sistema físico, para registrar a retirada e devolução das chaves conforme necessário.|
+|0(a)|Projeto Keys é uma aplicação web|
+|que|identifica o servidor e/ou aluno de posse da chave e o momento(data e hora) de entrega e devolução.|
+|diferente do| método atual e manual |
+|nosso produto|é uma alternativa segura e eficiente para o controle de entrega/posse das chaves.|
