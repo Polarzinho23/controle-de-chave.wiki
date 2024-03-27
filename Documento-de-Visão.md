@@ -43,4 +43,4 @@ Notificar os responsáveis.|	Alta	|Informar os responsáveis sobre quem pega a a
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
-textotextotextotexto
+A perspectiva do software de controle e posse das chaves é proporcionar uma solução tecnológica eficiente e abrangente para gerenciar o acesso físico aos espaços e recursos dentro de uma instituição. 
