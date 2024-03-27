@@ -9,9 +9,7 @@ Este projeto propõe o desenvolvimento de um sistema de controle de chaves para 
 
 # 2.Posicao
 ## 2.1 Oportunidade de Negócios
-A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
 
-Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
 
 ## 2.2 Instrução do Problema
 |O problema Seria|dificuldade de entrega das chaves|
@@ -19,3 +17,12 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |**Que afeta**|Professores e alunos |
 |**cujo impacto é**|Na limpeza dos laboiratorios e aulas|
 |**E uma boa solução seria**|uma aplicação web para o cadastors das entragas e poses das chaves |
+
+## 2.3 Instrução de posição do produto
+|Para| o corpo docente e responsáveis|
+|------|-------------------------------------|
+|que|                           |
+|0(a)|
+|que|                            |
+|diferente do|                        |
+|nosso produto|                            |
