@@ -6,7 +6,8 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 # 2. Visão dos Casos de Uso
-![aula01 drawio](https://github.com/Polarzinho23/controle-de-chave/assets/163913547/65ba2de3-aaa8-4082-8777-5c1d66226fe8)
+![aula01 drawio (2)](https://github.com/Polarzinho23/controle-de-chave/assets/163913547/b075023e-8932-44e8-a114-4743045483dd)
+
 ## 2.1 Atores de Casos de Uso
 |Ator|	Descrição|
 |-------|---------|
