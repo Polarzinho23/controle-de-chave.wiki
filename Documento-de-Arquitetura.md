@@ -17,10 +17,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrições de Casos de Uso
 |Caso de Uso|	Descrição|
 |------------|------------|
-|UC01 - #Autorizar posse da Chave|	O Vigilante ira autorizar a posse da chave para o usuário.|
-|UC02 - #Manter Chave|	Consultar, autorizar e Registrar a posse da chave.|
-|UC03 - #Cadastrar posse da Chave |	Cadastrar devolução da chave do usuário|
-|UC04 - #Retirar posse da chave|	Cadastrar a retirada da chave do usuário.|
-|UC05 - #Consultar a posse da chave |	Saber com que a chave esta .|
-|UC06 - #Transferir posse da chave 	Transferir a posse da chave do usuário para outro usuário.|
+|UC01 - Autorizar posse da Chave|	O Vigilante ira autorizar a posse da chave para o usuário.|
+|UC02 - Manter Chave|	Consultar, autorizar e Registrar a posse da chave.|
+|UC03 - Cadastrar posse da Chave |	Cadastrar a entrega da chave do usuário|
+|UC04 - Retirar posse da chave|	Cadastrar a devolução da chave do usuário.|
+|UC05 - Consultar a posse da chave |	Saber com que a chave esta .|
+|UC06 - Transferir posse da chave |	Transferir a posse da chave do usuário para outro usuário.|
 |UC07 - Solicitar Autorização|	Solicitar autorização de posse da chave para o Servidor.|
