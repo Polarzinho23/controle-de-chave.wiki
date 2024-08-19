@@ -28,3 +28,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 3. Visão Lógica
 ## 3.1 Classes
 ![Diagrama de classe drawio](https://github.com/user-attachments/assets/b6f580d6-7971-42a8-894b-28d439a37bf7)
+
+# 3.2 Colaboração entre Classes
+O objetivo 
