@@ -30,4 +30,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![Diagrama de classe drawio](https://github.com/user-attachments/assets/b6f580d6-7971-42a8-894b-28d439a37bf7)
 
 # 3.2 Colaboração entre Classes
-O objetivo 
+O objetivo deste tópico é aprensentar as pincipais colaborações entre as classes para executar suas funcões dentro do sistema
+![possechave](https://github.com/user-attachments/assets/98c842e7-a3c4-4265-a55a-5402051955d4)
+
