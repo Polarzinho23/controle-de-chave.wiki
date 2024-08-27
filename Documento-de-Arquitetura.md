@@ -35,9 +35,9 @@ O objetivo deste tópico é aprensentar as pincipais colaborações entre as cla
 
 ![possechave](https://github.com/user-attachments/assets/98c842e7-a3c4-4265-a55a-5402051955d4)
 
-# 3.2.2 Lógica das Responsabilidades
-**Classe**: Posse
-**Responsabilidade**: cadastrar() - Cadastrar a Posse de uma chave para um usuario
+# 3.2.2 Lógica das Responsabilidades.
+**Classe**: Posse.
+**Responsabilidade**: cadastrar() - Cadastrar a Posse de uma chave para um usuário.
 - Verificar se o usuário(matricula) existe.
 - Criar objeto usuário.
 - Verificar se a Chave(código) existe.
@@ -46,10 +46,23 @@ O objetivo deste tópico é aprensentar as pincipais colaborações entre as cla
 - Verificar se o usuário tem autorização.
 - Validar usuário com senha.
 - Add data de entrega da chave.
-- Mudar a Chave para indisponivel.
+- Mudar a Chave para indisponível.
 
 
-**Responsabilidade**: devolver()-Retirar a posse da chave de um usuário.
+**Responsabilidade**: devolver() - Retirar a posse da chave de um usuário.
 - Verificar se a chave(código) existe.
 - Add data devolução da chave.
-- Mudar a Chave para disponivel.
+- Mudar a Chave para disponível.
+
+**Responsabilidade**: pesquisar() - Pesquisar a posse da chave de um usuário.
+- Verificar se a Chave(código) existe.
+- Exibir os dados do Usuário que esta com a Chave.
+-Caso contrario, se o usuario for informado, Verificar se esse usuario existe.
+-Exibir os dados da Chave que esta de posse da chave
+
+**Responsabilidade**: notificacao() - Gerar uma notificação para todos os usuario que não devolveram as chaves.
+- 
+
+
+**Responsabilidade**: Transferir() - transferir posse de uma chave para outro usuário
+
