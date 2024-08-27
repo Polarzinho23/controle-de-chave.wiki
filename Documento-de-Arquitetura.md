@@ -60,9 +60,16 @@ O objetivo deste tópico é aprensentar as pincipais colaborações entre as cla
 -Caso contrario, se o usuario for informado, Verificar se esse usuario existe.
 -Exibir os dados da Chave que esta de posse da chave
 
-**Responsabilidade**: notificacao() - Gerar uma notificação para todos os usuario que não devolveram as chaves.
-- 
+
+**Responsabilidade**: emAberto() - Listar todas as Chaves não devolvidas.
+- Filtrar as posses que não tem data e devolução registradas.
+- Retornar as chaves que estão em aberto.
 
 
-**Responsabilidade**: Transferir() - transferir posse de uma chave para outro usuário
+**Responsabilidade**: notificacao() - Gerar uma notificação para todos os usuário que não devolveram as chaves.
+- Enviar uma mensagem ao usuário para a devolução da(s) chave(s).
 
+
+**Responsabilidade**: Transferir() - transferir posse de uma chave de um usuário para outro usuário
+- Verificar se o Usuário(matricula) existe.
+- Validar a transferencia da chave do usuario1 para o usuario2. 
